@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local/private project files
+notes.md
+
+# large local dataset
+data/Artworks.json
