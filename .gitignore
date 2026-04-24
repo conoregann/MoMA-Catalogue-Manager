@@ -42,6 +42,7 @@ next-env.d.ts
 
 # local/private project files
 notes.md
+script.md
 
 # large local dataset
 data/Artworks.json
