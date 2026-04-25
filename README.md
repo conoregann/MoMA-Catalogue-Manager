@@ -68,7 +68,7 @@ npm run start
 - Sorting by title, normalized artwork year, and newest records
 - Normalized `sortYear` extraction for messy MoMA date values
 - Varied department seeding instead of simply taking the first records
-- Dashboard cards for total records, current filtered results, and top department across the seeded database
+- Dashboard cards for total records, current filtered results, and top department within the current result set
 - Responsive mobile-first layout
 - Mobile filter drawer
 - Add, edit, and delete modals
@@ -204,14 +204,14 @@ Date sorting uses `sortYear` and `hasSortYear`, so `Date Oldest` and `Date Newes
   "data": {
     "total": 10000,
     "filtered": 245,
-    "topDepartment": "Photography",
+    "topDepartment": "Painting & Sculpture",
     "departments": [],
     "classifications": []
   }
 }
 ```
 
-`total` and `topDepartment` describe the full seeded database. `filtered` describes the active search/filter result set.
+`total` describes the full seeded database. `filtered` and `topDepartment` describe the active search/filter result set.
 
 ### Error Response
 
