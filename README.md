@@ -133,6 +133,8 @@ On startup, the app:
 6. Normalizes useful fields.
 7. Inserts the records into MongoDB.
 
+The application expects the real dataset to exist at `data/Artworks.json`. If this file is missing, startup fails with a clear setup error rather than silently using placeholder data.
+
 The default seed size is 1,000 records:
 
 ```bash
