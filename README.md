@@ -261,23 +261,6 @@ The database layer handles:
 8. `PUT /api/artworks/:id` updates an artwork without clearing omitted fields.
 9. `DELETE /api/artworks/:id` deletes an artwork and returns a success message.
 
-## Suggested Video Demo Flow
-
-Use [script.md](script.md) for the full script.
-
-Recommended flow:
-
-1. Start with `SEED_LIMIT=10000 npm run dev`.
-2. Show dashboard and 10,000-record seed.
-3. Demonstrate pagination.
-4. Demonstrate debounced search.
-5. Apply department and classification filters.
-6. Demonstrate `Date Oldest` / `Date Newest` and explain `sortYear`.
-7. Add a new artwork with a complex date such as `Paris, late 1996`.
-8. Edit the artwork and explain partial update handling.
-9. Delete the artwork with confirmation.
-10. Open About this page and explain architecture, limitations, and alternatives.
-
 ## Limitations
 
 - MongoDB Memory Server is in-memory, so records created, updated, or deleted during a session are lost when the Node.js server restarts.
