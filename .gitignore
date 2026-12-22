@@ -40,3 +40,6 @@ next-env.d.ts
 
 # large local dataset
 data/Artworks.json
+
+# MoMA dataset (about 138 MB, downloaded separately)
+/data/Artworks.json
